@@ -372,7 +372,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <article class="wrap section news-article" data-news-article="meet-our-partners" data-date="2026-12-09" hidden><a class="text-link news-back" href="#news">← All news</a><header class="news-article-head"><time datetime="2026-12-09">9 December 2026</time><h1>Meet the partners behind Panthera</h1><p class="page-lead">An introduction to our confirmed partners: ClearlyDev, MetaClip and LevelUpPops.</p></header><figure class="news-cover"><div class="news-partner-cover"><span>ClearlyDev</span><span>MetaClip</span><span>LevelUpPops</span></div></figure><div class="news-body"><p>Panthera Sim Racing is pleased to recognise ClearlyDev, MetaClip and LevelUpPops as our confirmed partners.</p><p>As an independent sim racing team, we appreciate the organisations and creators who choose to be part of our journey.</p><ul><li><a href="https://clearlydev.com/">ClearlyDev</a></li><li><a href="https://metaclip.app/">MetaClip</a></li><li><a href="https://www.youtube.com/@LevelUpPops">LevelUpPops</a></li></ul><p>We welcome enquiries from businesses and creators interested in collaborating with Panthera.</p><p><a class="text-link" href="#contact?topic=partnership">Partnership enquiries</a></p></div><a class="button button-outline" href="#news">Back to all news</a></article>
 </div><div data-view="contact" hidden="hidden"><section class="page-intro "><div class="wrap"><p class="kicker">Get in touch</p><h1>Contact<span>.</span></h1><p class="page-lead">For partnership enquiries, recruitment and general questions, we look forward to hearing from you.</p></div></section>
 <section class="wrap section contact-grid"><div class="contact-details"><p class="kicker">Enquiries</p><h2>Let’s talk racing<span>.</span></h2><dl class="contact-topics"><div><dt>Partnerships</dt><dd>Collaborations and sponsorship enquiries.</dd></div><div><dt>Recruitment</dt><dd>Interested in racing with Panthera Sim Racing.</dd></div><div><dt>General questions</dt><dd>Questions about the team and our racing programmes.</dd></div></dl></div>
-<form id="enquiry-form" class="enquiry-form" action="https://formsubmit.co/ajax/info@pantherasimracing.com" method="post"><h2>Write an enquiry.</h2><p>Fill in your details and send your message directly to our team.</p><label for="topic">Enquiry type</label><select id="topic" name="topic" required><option value="general">General question</option><option value="partnership">Partnership</option><option value="recruitment">Recruitment</option></select><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="100"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="150"><label for="message">Message</label><textarea id="message" name="message" rows="5" required maxlength="3000"></textarea><div hidden aria-hidden="true"><label for="enquiry-honey">Leave this field empty</label><input id="enquiry-honey" type="text" name="_honey" tabindex="-1" autocomplete="off"></div><button type="submit" class="button" disabled>Send message</button><p id="enquiry-status" role="status" aria-live="polite" style="margin:12px 0 0" hidden></p><p style="margin:16px 0 0;font-size:.75rem">Your details are processed via <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">FormSubmit</a> to deliver your enquiry. Please do not include passwords or sensitive information.</p><noscript><p>Enable JavaScript to send your enquiry securely.</p></noscript></form></section>
+<form id="enquiry-form" class="enquiry-form" action="https://api.web3forms.com/submit" method="post"><input type="hidden" name="access_key" value="7408afbc-b3e6-4568-8bc4-ec5b3c6411ef"><h2>Write an enquiry.</h2><p>Fill in your details and send your message directly to our team.</p><label for="topic">Enquiry type</label><select id="topic" name="topic" required><option value="general">General question</option><option value="partnership">Partnership</option><option value="recruitment">Recruitment</option></select><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="100"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="150"><label for="message">Message</label><textarea id="message" name="message" rows="5" required maxlength="3000"></textarea><div hidden aria-hidden="true"><label for="enquiry-honey">Leave this field empty</label><input id="enquiry-honey" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div><button type="submit" class="button" disabled>Send message</button><p id="enquiry-status" role="status" aria-live="polite" style="margin:12px 0 0" hidden></p><p style="margin:16px 0 0;font-size:.75rem">Your details are processed via <a href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Web3Forms</a> to deliver your enquiry. Please do not include passwords or sensitive information.</p><noscript><p>Enable JavaScript to send your enquiry securely.</p></noscript></form></section>
 
 </div></main>
 <footer class="footer"><div class="wrap footer-top"><div><a class="brand" href="#home" aria-label="Panthera Sim Racing home"><img class="brand-emblem" src="panthera-emblem.webp" alt="" width="384" height="133" decoding="async"><span class="brand-name">PANTHERA<span>SIM RACING</span></span></a><p>Independent sim racing.<br>Mazda Cup · Porsche Cup · GT3 · LMP2.<br>iRacing · LMU · AC EVO</p></div><div class="footer-links"><div><h2>Our Racing</h2><a href="#racing">All programmes</a><a href="#porsche-cup">Porsche Cup</a><a href="#mazda-cup">Mazda Cup</a><a href="#gt3">GT3</a><a href="#lmp2">LMP2</a><a href="#gallery">Gallery</a></div><div><h2>Team</h2><a href="#about">About</a><a href="#drivers">Drivers</a><a href="#sponsors">Sponsors</a><a href="#news">News</a><a href="#contact">Contact</a></div></div></div><div class="wrap footer-bottom"><span>© Panthera Sim Racing</span><a href="#top">Back to top</a></div></footer>
@@ -469,7 +469,7 @@ if (galleryDialog) {
   });
 }
 
-// Contact form: send enquiries directly via FormSubmit, without opening an email app.
+// Contact form: send enquiries directly via Web3Forms, without opening an email app.
 const enquiryForm = document.querySelector('#enquiry-form');
 if (enquiryForm) {
   const topic = document.querySelector('#topic');
@@ -477,9 +477,8 @@ if (enquiryForm) {
   if (Array.from(topic.options).some(option => option.value === selectedTopic)) topic.value = selectedTopic;
   const status = document.querySelector('#enquiry-status');
   const submitButton = enquiryForm.querySelector('button[type="submit"]');
-  const recipientForTopic = () => topic.value === 'partnership' ? 'partnerships@pantherasimracing.com' : 'info@pantherasimracing.com';
-  const endpointForTopic = () => 'https://formsubmit.co/ajax/' + recipientForTopic();
-  function syncRecipient() { enquiryForm.action = endpointForTopic(); }
+  const accessKeyForTopic = () => topic.value === 'partnership' ? '1669419d-80da-48e2-bcef-d6ec0d4da27a' : '7408afbc-b3e6-4568-8bc4-ec5b3c6411ef';
+  function syncRecipient() { enquiryForm.elements.access_key.value = accessKeyForTopic(); }
   function showStatus(message, kind) {
     status.hidden = false;
     status.textContent = message;
@@ -493,19 +492,19 @@ if (enquiryForm) {
     event.preventDefault();
     if (sending || !enquiryForm.reportValidity()) return;
     const data = new FormData(enquiryForm);
-    if (String(data.get('_honey') || '').trim()) return;
+    if (data.has('botcheck')) return;
     const selected = topic.selectedOptions[0].textContent;
     const originalTopic = topic.value;
-    const endpoint = endpointForTopic();
+    const endpoint = 'https://api.web3forms.com/submit';
     const payload = {
+      access_key: accessKeyForTopic(),
       name: String(data.get('name')).trim(),
       email: String(data.get('email')).trim(),
       topic: selected,
       message: String(data.get('message')).trim(),
-      _subject: selected + ' — Panthera Sim Racing',
-      _template: 'table',
-      _honey: '',
-      _url: 'https://pantherasimracing.com/#contact'
+      subject: selected + ' — Panthera Sim Racing',
+      from_name: 'Panthera website',
+      botcheck: false
     };
     if (!payload.name || !payload.message) { showStatus('Please enter your name and message.', 'error'); return; }
     sending = true;
@@ -518,11 +517,6 @@ if (enquiryForm) {
     try {
       const response = await fetch(endpoint, {method:'POST', headers:{'Accept':'application/json','Content-Type':'application/json'}, body:JSON.stringify(payload), signal:controller.signal});
       const result = await response.json();
-      const providerMessage = String(result.message || '');
-      if (/activat|confirm your form/i.test(providerMessage)) {
-        showStatus('Your message was received by our form service, but delivery is awaiting mailbox activation. Please try again later if you do not receive a reply.', 'pending');
-        return;
-      }
       if (!response.ok || !(result.success === true || result.success === 'true')) throw Error('Submission not accepted');
       enquiryForm.reset();
       topic.value = originalTopic;
